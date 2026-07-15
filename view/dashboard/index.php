@@ -15,7 +15,7 @@
 
           <!-- 1. Modern Text Input -->
           <div class="form-floating mb-4">
-            <input type="text" class="form-control border-2 bg-light bg-opacity-50" placeholder="Task Name" id="taskName_input">
+            <input type="text" class="form-control border-2 bg-light bg-opacity-50" placeholder="Task Name" id="taskName_input" required>
             <label for="floatingInput" class="text-secondary fw-medium">Task Name</label>
           </div>
 
