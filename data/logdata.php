@@ -26,12 +26,12 @@ function sessionStart($user,$id){
 }
 
 if($event == "login"){
-	$sql = "Select id,name,pass from users where name=:username and pass=:password;";
+	$sql = "Select user_id,username,password from user_tbl where username=:username and password=:password;";
 	$param = array(':username' => $username, ':password' => $password);
 	$val = $db->getValue($sql,$param);
 	if(!empty($val)){
 		foreach ($val as $row => $data) {
-			sessionStart($data['name'],$data['id']);
+			sessionStart($data['username'],$data['user_id']);
 			echo "passed";
 		}
 		

@@ -22,11 +22,11 @@ if(isset($_POST['password'])){
 
 
 if($action == "register"){
-		$sql = "select id from users where name=:username";
+		$sql = "select user_id from user_tbl where username=:username";
 		$param = array(':username' => $username);
 		$val = $db->getValue($sql,$param);
 		if(empty($val)){
-			$sql = "insert into users(name,pass) values(:username,:password)";
+			$sql = "insert into user_tbl(username,password) values(:username,:password)";
 			$param = array(':username' => $username, ':password' => $password);
 			$val =$db->runQuery($sql,$param);
 			if (!empty($val)) {

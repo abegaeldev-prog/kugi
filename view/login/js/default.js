@@ -14,11 +14,13 @@ $(document).ready(function(){
 			dataType:'text',
 			data:{event:'login',username:username,password:password},
 			beforeSend:function(xhr){
+				console.log(username);
+				console.log(password);
 			},
 			success:function(data){
 				console.log(data+" result");
 				if(data == "passed"){
-					window.location.href="http://localhost/ryb/presentation";
+					window.location.href="http://localhost/kugi/dashboard";
 				}
 				if(data == "failed"){
 					alert("incorrect username or password!");

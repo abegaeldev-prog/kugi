@@ -9,7 +9,7 @@ class Database extends PDO
 
 	function __construct()
 	{
-		parent::__construct("mysql:host=localhost;dbname=ceb;","root","70986019");	
+		parent::__construct("mysql:host=localhost;dbname=kugi_db;","root","70986019");	
 		//parent::__construct("mysql:host=153.92.15.18;dbname=u144301838_cebBible;","u144301838_bible_admin","Angels0ftd3v##");	
 		//parent::__construct("mysql:host=freedb.tech;dbname=freedbtech_myelination","freedbtech_username","password");
 		//parent::__construct("mysql:host=db4free.net;dbname=myelination_db","nebuchadnezar","inhVICG6fi5uFk8");
