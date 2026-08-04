@@ -36,3 +36,17 @@ if($event == 'save'){
     }   
     
 }
+
+if($event == 'readTask'){
+    $sql = "select task,status from task_tbl  where task like :keyword limit 5;";
+    $param = array(':keyword' => $keyword);
+    $val = $db->getData($sql,$param);
+    
+    if(!empty($val)){
+        echo json_encode($val);
+    }else{
+        echo json_encode('no record found');    
+    }   
+
+    
+}

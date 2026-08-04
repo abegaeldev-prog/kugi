@@ -49,6 +49,9 @@
             </label>
           </div>
 
+          <!-- --------------------------------------------UPDATES ------------------------------------- -->
+         
+          <!-- --------------------------------------------UPDATES ------------------------------------- -->
           <!-- 3. Modern Save Button -->
           <button type="button" class="btn btn-primary w-100 py-2.5 fw-bold rounded-3 shadow-sm transition-all" id="taskNew_btn">
             Save Task
@@ -64,41 +67,7 @@
       </div>
 
       <!-- Table Wrapper for Responsiveness -->
-      <div class="table-responsive border border-0 shadow-sm rounded-3">
-        <table class="table table-hover align-middle m-0 bg-white">
-          <thead class="table-light border-bottom border-2">
-            <tr>
-              <th scope="col" class="small fw-bold text-secondary ps-3 py-3">Task Details</th>
-              <th scope="col" class="small fw-bold text-secondary text-end pe-3 py-3">Actions</th>
-            </tr>
-          </thead>
-          <tbody>
-            <!-- Row 1 -->
-            <tr>
-              <td class="ps-3 py-3">
-                <span class="d-block fw-semibold text-dark mb-1">Update profile settings</span>
-                <span class="badge bg-warning bg-opacity-20 text-warning-emphasis border border-warning border-opacity-50 small rounded-pill px-2.5 py-1">In Progress</span>
-              </td>
-              <td class="text-end text-nowrap pe-3 py-3">
-                <button type="button" class="btn btn-sm btn-light border fw-medium me-1" title="Edit">Edit</button>
-                <button type="button" class="btn btn-sm btn-outline-danger fw-medium" title="Delete">Delete</button>
-              </td>
-            </tr>
-            <!-- Row 2 -->
-            <tr>
-              <td class="ps-3 py-3">
-                <span class="d-block fw-semibold text-dark mb-1">Review deployment logs</span>
-                <span class="badge bg-success bg-opacity-20 text-success-emphasis border border-success border-opacity-50 small rounded-pill px-2.5 py-1">Completed</span>
-              </td>
-              <td class="text-end text-nowrap pe-3 py-3">
-                <button type="button" class="btn btn-sm btn-light border fw-medium me-1" title="Edit">Edit</button>
-                <button type="button" class="btn btn-sm btn-outline-danger fw-medium" title="Delete">Delete</button>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
+       <div id = "taskDisplay_id"></div>
     </div>
   </div>
 </div>
