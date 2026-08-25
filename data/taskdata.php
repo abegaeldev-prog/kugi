@@ -4,8 +4,14 @@ include_once("../lib/session.php");
 
 $db = new Database();
 
+
+
 if(isset($_POST['event'])){
     $event = $_POST['event'];
+}
+
+if(isset($_POST['id'])){
+    $id = $_POST['id'];
 }
 
 if(isset($_POST['task'])){
@@ -14,6 +20,10 @@ if(isset($_POST['task'])){
 
 if(isset($_POST['status'])){
     $status = $_POST['status'];
+}
+
+if(isset($_POST['done'])){
+    $done = $_POST['done'];
 }
 
 if(isset($_POST['keyword'])){
@@ -25,8 +35,34 @@ if(isset($_POST['keyword'])){
 
 
 if($event == 'save'){
-    $sql= 'insert into task_tbl(task,status) values(:task,:status)';
-    $param = array(':task' => $task,':status' => $status);
+    $sql= 'insert into newtask_tbl(task,done,startedDate,latestDate) values(:task,:done,now(),now())';
+    $param = array(':task' => $task,':done' => $done);
+    $val = $db->runQuery($sql,$param);
+
+    if(!empty($val)){
+        echo json_encode('success');    
+    }else{
+        echo json_encode('no record found');
+    }   
+    
+}
+
+if($event == 'update'){
+    $sql= 'update newtask_tbl set done=:done where id =:id';
+    $param = array(':done' => $done,':id' => $id);
+    $val = $db->runQuery($sql,$param);
+
+    if(!empty($val)){
+        echo json_encode('success');    
+    }else{
+        echo json_encode('no record found');
+    }   
+    
+}
+
+if($event == 'delete'){
+    $sql= 'delete from newtask_tbl where id =:id';
+    $param = array(':id' => $id);
     $val = $db->runQuery($sql,$param);
 
     if(!empty($val)){
