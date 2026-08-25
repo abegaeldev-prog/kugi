@@ -38,7 +38,8 @@ if($event == 'save'){
 }
 
 if($event == 'readTask'){
-    $sql = "select task,status from task_tbl  where task like :keyword limit 5;";
+   // $sql = "select task,status from task_tbl  where task like :keyword limit 5;";
+    $sql = "select id,task,done from newTask_tbl where task like :keyword;";
     $param = array(':keyword' => $keyword);
     $val = $db->getData($sql,$param);
     
