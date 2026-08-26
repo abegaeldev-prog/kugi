@@ -30,6 +30,7 @@ $(document).ready(function(){
 				 console.log(xhr);
 				 console.log(status);
 				 console.log(error);
+				 console.log("Response:", xhr.responseText);
 			}
 
 		});
